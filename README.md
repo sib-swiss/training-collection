@@ -196,7 +196,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Wes McKinney** wesm/pydata-book](https://github.com/wesm/pydata-book)
 - [**Kevin Heavey** kevinheavey/modern-polars](https://github.com/kevinheavey/modern-polars/) | [website](https://kevinheavey.github.io/modern-polars/)
 - [**Python Packages** py-pkgs/py-pkgs](https://github.com/py-pkgs/py-pkgs) | [website](https://py-pkgs.org)
-- [**bioinfo-prog** bioinfo-prog/cours-python](https://github.com/bioinfo-prog/cours-python) | [website](https://python.sdv.u-paris.fr)
+- [**bioinfo-prog** bioinfo-prog/cours-python](https://github.com/bioinfo-prog/cours-python) | [website](https://python.sdv.u-pariscite.fr)
 - [**R. Burke Squires** burkesquires/python_biologist](https://github.com/burkesquires/python_biologist)
 - [**Sergio Martínez Cuesta** semacu/data-science-python](https://github.com/semacu/data-science-python)
 - [**MolSSI Education** MolSSI-Education/python_scripting_cms](https://github.com/MolSSI-Education/python_scripting_cms) | [website](https://molssi-education.github.io/python_scripting_cms)
@@ -524,7 +524,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Sydney Informatics Hub** Sydney-Informatics-Hub/hello-nextflow](https://github.com/Sydney-Informatics-Hub/hello-nextflow) | [website](https://sydney-informatics-hub.github.io/hello-nextflow/)
 - [**Sydney Informatics Hub** Sydney-Informatics-Hub/customising-nfcore-workshop](https://github.com/Sydney-Informatics-Hub/customising-nfcore-workshop) | [website](https://sydney-informatics-hub.github.io/customising-nfcore-workshop/)
 - [**Nurlan Kerimov** kerimoff/workflows-nextflow](https://github.com/kerimoff/workflows-nextflow/) | [website](https://carpentries-incubator.github.io/workflows-nextflow/)
-- [**Jeferyd Yepes G** jeffe107/nextflow-training](https://github.com/jeffe107/nextflow-training) | [website](https://jeffe107.github.io/nextflow-training/)
+- [**Jeferyd Yepes G** jeffe107/nextflow-training](https://github.com/jeffe107/nextflow-training) | [website](https://sib-swiss.github.io/nextflow-training/)
 
 ### Snakemake
 
@@ -781,7 +781,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**bioinformatics.ca** bioinformaticsdotca/MIC_2022](https://github.com/bioinformaticsdotca/MIC_2022)
 - [**bioinformatics.ca** bioinformaticsdotca/AMB_2024](https://github.com/bioinformaticsdotca/AMB_2024)
 - [**microbiome** microbiome/OMA](https://github.com/microbiome/OMA/) | [website](https://microbiome.github.io/OMA)
-- [**SIB Swiss Institute of Bioinformatics** sib-swiss/metagenomics-data-analysis-training](https://github.com/sib-swiss/metagenomics-data-analysis-training) | [website](https://www.sib.swiss/training/course/20250507_MEMIC)
+- [**SIB Swiss Institute of Bioinformatics** sib-swiss/metagenomics-training](https://github.com/sib-swiss/metagenomics-data-analysis-training) | [website](https://sib-swiss.github.io/metagenomics-training/)
 - [**The Gulbenkian Training Programme in Bioinformatics** GTPB/AM22](https://github.com/GTPB/AM22)
 
 ### Epidemiology
@@ -965,7 +965,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Rafael A Irizarry** rafalab/dsbook](https://github.com/rafalab/dsbook)
 - [**Stephanie Hicks** stephaniehicks/superwomen](https://github.com/stephaniehicks/superwomen) | [website](https://www.stephaniehicks.com/superwomen/)
 - [**Hacking for Science** h4sci/h4sci-course](https://github.com/h4sci/h4sci-course)
-- [**DataTalksClub** DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | [website](https://courses.datatalks.club/register/de-zoomcamp/)
+- [**DataTalksClub** DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | [website](https://datatalks.club/courses/de-zoomcamp)
 - [**Jose A Dianes** jadianes/data-science-your-way](https://github.com/jadianes/data-science-your-way) | [website](http://jadianes.github.io/data-science-your-way)
 - [**Jose A Dianes** jadianes/spark-r-notebooks](https://github.com/jadianes/spark-r-notebooks) | [website](http://jadianes.github.io/spark-r-notebooks)
 - [**Data Carpentry** datacarpentry/python-ecology-lesson](https://github.com/datacarpentry/python-ecology-lesson) | [website](https://datacarpentry.github.io/python-ecology-lesson/)
