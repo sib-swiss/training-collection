@@ -198,7 +198,6 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Python Packages** py-pkgs/py-pkgs](https://github.com/py-pkgs/py-pkgs) | [website](https://py-pkgs.org)
 - [**bioinfo-prog** bioinfo-prog/cours-python](https://github.com/bioinfo-prog/cours-python) | [website](https://python.sdv.u-pariscite.fr)
 - [**R. Burke Squires** burkesquires/python_biologist](https://github.com/burkesquires/python_biologist)
-- [**Sergio Martínez Cuesta** semacu/data-science-python](https://github.com/semacu/data-science-python)
 - [**MolSSI Education** MolSSI-Education/python_scripting_cms](https://github.com/MolSSI-Education/python_scripting_cms) | [website](https://molssi-education.github.io/python_scripting_cms)
 - [**Jean de Dieu Nyandwi** Nyandwi/PythonBasics](https://github.com/Nyandwi/PythonBasics)
 - [**Scott Reed** scottmreed/molecular_informatics](https://github.com/scottmreed/molecular_informatics)
@@ -525,6 +524,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Sydney Informatics Hub** Sydney-Informatics-Hub/customising-nfcore-workshop](https://github.com/Sydney-Informatics-Hub/customising-nfcore-workshop) | [website](https://sydney-informatics-hub.github.io/customising-nfcore-workshop/)
 - [**Nurlan Kerimov** kerimoff/workflows-nextflow](https://github.com/kerimoff/workflows-nextflow/) | [website](https://carpentries-incubator.github.io/workflows-nextflow/)
 - [**Jeferyd Yepes G** jeffe107/nextflow-training](https://github.com/jeffe107/nextflow-training) | [website](https://sib-swiss.github.io/nextflow-training/)
+- [**Jeferyd Yepes G** jeffe107/taxoflow_tutorial](https://github.com/jeffe107/taxoflow_tutorial) | [website](https://taxoflow.work)
 
 ### Snakemake
 
@@ -803,6 +803,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**bioinformatics.ca** bioinformaticsdotca/BMB_2025](https://github.com/bioinformaticsdotca/BMB_2025)
 - [**bioinformatics.ca** bioinformaticsdotca/MIG_2025](https://github.com/bioinformaticsdotca/mig_2025)
 - [**nour0810** nour0810/Antibiotic-Learning-Laboratory](https://github.com/nour0810/Antibiotic-Learning-Laboratory) | [website](https://nour0810.github.io/Antibiotic-Learning-Laboratory/)
+- [**NCCR Microbiomes** nccr-microbiomes-org/Advanced_methods_in_microbial_community_analysis](https://github.com/nccr-microbiomes-org/Advanced_methods_in_microbial_community_analysis)
 
 ### Multiomics
 
@@ -832,6 +833,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**bioinformatics.ca** bioinformaticsdotca/ISO-V_2025](https://github.com/bioinformaticsdotca/iso-v_2025)
 - [**bioinformatics.ca** bioinformaticsdotca/ISO_2024](https://github.com/bioinformaticsdotca/iso_2024)
 - [**SIB Swiss Institute of Bioinformatics** sib-swiss/intro-spatial-transcriptomics-training](https://github.com/sib-swiss/intro-spatial-transcriptomics-training) | [website](https://sib-swiss.github.io/intro-spatial-transcriptomics-training/)
+- [**Sébastien Wieckowski** sbwiecko/intro-spatial-transcriptomics-training](https://github.com/sbwiecko/intro-spatial-transcriptomics-training) | [website](https://sib-swiss.github.io/intro-spatial-transcriptomics-training/)
 
 ### Long read sequencing
 
@@ -929,7 +931,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**Sergio Martínez Cuesta** semacu/20180223_ORCID_Chemistry_Cambridge](https://github.com/semacu/20180223_ORCID_Chemistry_Cambridge)
 - [**FAIR-by-Design-Methodology** FAIR-by-Design-Methodology/FAIR-by-Design_Book](https://github.com/fair-by-design-methodology/FAIR-by-Design_Book/) | [website](https://fair-by-design-methodology.github.io/FAIR-by-Design_Book/)
 - [**The Carpentries Incubator** carpentries-incubator/FAIR-research-data-coursebook](https://github.com/carpentries-incubator/FAIR-research-data-coursebook) | [website](https://carpentries-incubator.github.io/FAIR-research-data-coursebook/)
-- [**SciLifeLab-Training** SciLifeLab-Training/open-science](https://github.com/scilifelab-training/open-science) | [website](https://scilifelab-training.github.io/open-science/2605/)
+- [**SciLifeLab-Training** SciLifeLab-Training/open-science](https://github.com/scilifelab-training/open-science) | [website](https://scilifelab-training.github.io/open-science/)
 
 ### Reproducibility
 
@@ -956,6 +958,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 ### Knowledge graph
 
 - [**Idiap Research Institute** idiap/tutorial-biokg-meet-llm](https://github.com/idiap/tutorial-biokg-meet-llm)
+- [**Koetai** Koetai/scopoli](https://github.com/Koetai/scopoli) | [website](https://koetai.github.io/scopoli/)
 
 ## Statistics and machine learning
 
@@ -1075,6 +1078,7 @@ Below you'll find a curated list of **bioinformatics training material**. All ma
 - [**The Carpentries Lab** carpentries-lab/deep-learning-intro](https://github.com/carpentries-lab/deep-learning-intro) | [website](https://carpentries-lab.github.io/deep-learning-intro/)
 - [**BiotrAIn-community** BiotrAIn-community/BiotrAIn-hub-spokes](https://github.com/BiotrAIn-community/BiotrAIn-hub-spokes) | [website](https://www.ebi.ac.uk/training/our-partnerships/biotrain)
 - [**Sean Davis** seandavi/ai-in-medicine-curriculum](https://github.com/seandavi/ai-in-medicine-curriculum)
+- [**agentsforsci-ghe** agentsforsci-ghe/website](https://github.com/agentsforsci-ghe/website) | [website](https://agentsforsci-ghe.github.io/website/)
 
 ### Large language models
 
